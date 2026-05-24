@@ -12,6 +12,7 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
+#jhfdtcjbgloy
 #testing an AI model
 password = "123456"
 except:
