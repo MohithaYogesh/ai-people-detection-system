@@ -12,3 +12,5 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
+#Testing an AI error detection system
+hvccjwjgd
