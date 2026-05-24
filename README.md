@@ -38,3 +38,5 @@ AI_Project/
 ## Controls
 - ESC key to exit the application
 - Webcam feed starts automatically
+## Testing Pull Request
+This is a sample PR for testing.
