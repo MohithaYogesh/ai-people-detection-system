@@ -12,3 +12,8 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
+#testing an AI model
+password = "123456"
+except:
+    pass
+    Third branch with a new pull request
